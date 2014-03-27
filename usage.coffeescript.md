@@ -1,3 +1,31 @@
 [Home](Home) > [Usage](usage) > CoffeeScript / JavaScript
 
+The compiled library consists of three files:
+
+1. `levenshtein-transducer.js` (`levenshtein-transducer.min.js`)
+  - Consists of the Levenshtein transducer and its direct dependencies.
+2. `levenshtein-distance.js` (`levenshtein-distance.min.js`)
+  - Consists of the memoized, Levenshtein distance functions.
+3. `liblevenshtein.js` (`liblevenshtein.min.js`)
+  - Consists of every file in the library.
+
+The file you are most likely interested in is `levenshtein-transducer.js`, which
+is the main subject of this document.
+
+Of course, you may use the CoffeeScript files.  Here is a brief overview of the
+structure of the source code:
+
+- `collection/` - Data structures used by the transducer
+	- `dawg.coffee` - Directed Acyclic Word Graph (i.e. MA-FSA, or Minimal Acyclic, Finite-State Automaton)
+	- `max-heap.coffee` - Max heap, used as a priority queue.
+- `levenshtein/` - Files specifically relating to Levenshtein distance
+	- `builder.coffee` - Constructs Levenshtein transducers.
+	- `distance.coffee` - Memoized functions for finding Levenshtein distance in the supported algorithms
+	- `transducer.coffee` - Driver for the Levenshtein transducer
+- `util/` - Utility functions, used during testing.
+	- `mutate.coffee` - Randomly-mutates a term
+	- `operations.coffee` - Set of elementary operations that can be performed on a term
+	- `permutations.coffee` - Generates all permutations of a list of elements
+	- `truth-table.coffee` - Generates a truth table, which is used when selecting combinations of parameters.
+
 libLevenshtein is maintained by @dylon
