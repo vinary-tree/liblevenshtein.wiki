@@ -85,6 +85,7 @@ $(function ($) {
     var candidates, term = $.trim($queryTerm.val());
 
     if (term) {
+    	// NOTE: You should ALWAYS include the maximum edit distance !!!
       candidates = transducer.transduce(term, MAX_EDIT_DISTANCE);
       printAutoComplete(candidates); // print the list of completions
     } else {
