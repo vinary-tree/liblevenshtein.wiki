@@ -55,7 +55,7 @@ To use the library on your website, reference the desired file from the
 </html>
 ```
 
-Once the script loads, you should construct a transducer via the [Buidler
+Once the script loads, you should construct a transducer via the [Builder
 Api](http://dylon.github.io/liblevenshtein/coffeescript/docs/builder.html).
 I'll give you a sample and then a more in-depth breakdown into its
 functionality (assuming [jQuery](http://jquery.com/) is being used):
