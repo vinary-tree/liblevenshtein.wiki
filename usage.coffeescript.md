@@ -226,4 +226,6 @@ builder = builder.maximum_candidates(10);
 This syntax comes in helpful when you want to pass `builder` to a function that
 builds-upon it: `builder = determineTransducerParams(builder)`.
 
+[Home](Home) > [Usage](usage) > CoffeeScript / JavaScript
+
 libLevenshtein is maintained by @dylon
