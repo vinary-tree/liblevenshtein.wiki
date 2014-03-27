@@ -7,6 +7,10 @@ Installation
 ------------
 - [CoffeeScript / JavaScript](installation.coffeescript)
 
+Building
+--------
+- [CoffeeScript / JavaScript](building.coffeescript)
+
 Testing
 -------
 - [CoffeeScript / JavaScript](testing.coffeescript)
