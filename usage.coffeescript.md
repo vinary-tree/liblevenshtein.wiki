@@ -28,6 +28,6 @@ structure of the source code:
 	- [`permutations.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/permutations.html) - Generates all permutations of a list of elements
 	- [`truth-table.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/truth-table.html) - Generates a truth table, which is used when selecting combinations of parameters.
 
-Each of the file composes its own module within the `levenshtein` namespace.
+Each file composes its own module within the `levenshtein` namespace.
 
 libLevenshtein is maintained by @dylon
