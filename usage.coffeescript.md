@@ -55,4 +55,43 @@ To use the library on your website, reference the desired file from the
 </html>
 ```
 
+Once the script loads, you should construct a transducer via the [Buidler
+Api](http://dylon.github.io/liblevenshtein/coffeescript/docs/builder.html).
+I'll give you a sample and then a more in-depth breakdown into its
+functionality (assuming [jQuery](http://jquery.com/) is being used):
+
+```javascript
+$(function ($) {
+  "use strict";
+
+  var MAX_EDIT_DISTANCE = 2;
+
+  var completion_list = getCompletionList(); // fictitious method
+
+  var builder = new levenshtein.Builder()
+    .dictionary(completion_list, false)  // generate spelling candidates from completion_list
+    .algorithm("transposition")          // use Levenshtein distance extended with transposition
+    .sort_candidates(true)               // sort the spelling candidates before returning them
+    .case_insensitive_sort(true)         // ignore character-casing while sorting terms
+    .include_distance(false)             // just return the ordered terms (drop the distances)
+    .maximum_candidates(10);             // only want the top-10 candidates
+
+  var transducer = builder.transducer();
+
+  var $queryTerm = $('#query-term-input-field');
+  $queryTerm.keyup(function (event) {
+    var candidates, term = $.trim($queryTerm.val());
+
+    if (term) {
+      candidates = transducer.transduce(term, MAX_EDIT_DISTANCE);
+      printAutoComplete(candidates); // print the list of completions
+    } else {
+      clearAutoComplet(); // user has cleared the search box
+    }
+
+    return true;
+  });
+});
+```
+
 libLevenshtein is maintained by @dylon
