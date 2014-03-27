@@ -1,3 +1,5 @@
+[Home](Home) > History
+
 Based largely on the works of [Stoyan Mihov](http://www.lml.bas.bg/~stoyan/),
 [Klaus Schulz](http://www.klaus-schulze.com/), and Petar Nikolaev Mitankin, this
 library generates Levenshtein transducers using nothing more than an input list
@@ -59,3 +61,5 @@ Information Retrieval, "Mathematical Applications in Search Engine Design",
 taught by [Dr. Rao Li](http://www.usca.edu/math/~mathdept/rli/) at the
 [University of South Carolina Aiken](http://web.usca.edu/). I highly recommend
 that course if you are in the area.
+
+libLevenshtein is maintained by @dylon
