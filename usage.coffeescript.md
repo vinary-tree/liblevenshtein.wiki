@@ -2,11 +2,11 @@
 
 The compiled library consists of three files:
 
-1. `levenshtein-transducer.js` (`levenshtein-transducer.min.js`)
+1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/levenshtein-transducer.min.js))
   - Consists of the Levenshtein transducer and its direct dependencies.
-2. `levenshtein-distance.js` (`levenshtein-distance.min.js`)
+2. [`levenshtein-distance.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/levenshtein-distance.js) ([`levenshtein-distance.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/levenshtein-distance.min.js))
   - Consists of the memoized, Levenshtein distance functions.
-3. `liblevenshtein.js` (`liblevenshtein.min.js`)
+3. [`liblevenshtein.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/liblevenshtein.js) ([`liblevenshtein.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/liblevenshtein.min.js))
   - Consists of every file in the library.
 
 The file you are most likely interested in is `levenshtein-transducer.js`, which
@@ -27,5 +27,7 @@ structure of the source code:
 	- `operations.coffee` - Set of elementary operations that can be performed on a term
 	- `permutations.coffee` - Generates all permutations of a list of elements
 	- `truth-table.coffee` - Generates a truth table, which is used when selecting combinations of parameters.
+
+Each of the file composes its own module within the `levenshtein` namespace.
 
 libLevenshtein is maintained by @dylon
