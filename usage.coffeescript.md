@@ -4,11 +4,11 @@
 
 The compiled library consists of three files:
 
-1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/levenshtein-transducer.min.js))
+1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.min.js))
   - Consists of the Levenshtein transducer and its direct dependencies.
-2. [`levenshtein-distance.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/levenshtein-distance.js) ([`levenshtein-distance.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/levenshtein-distance.min.js))
+2. [`levenshtein-distance.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-distance.js) ([`levenshtein-distance.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-distance.min.js))
   - Consists of the memoized, Levenshtein distance functions.
-3. [`liblevenshtein.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/liblevenshtein.js) ([`liblevenshtein.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.0/liblevenshtein.min.js))
+3. [`liblevenshtein.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/liblevenshtein.js) ([`liblevenshtein.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/liblevenshtein.min.js))
   - Consists of every file in the library.
 
 The file you are most likely interested in is `levenshtein-transducer.js`, which
@@ -45,7 +45,7 @@ To use the library on your website, reference the desired file from the
   <head>
     <!-- stuff ... -->
     <script type="text/javascript"
-      src="http://dylon.github.com/liblevenshtein/javascripts/2.0.0/levenshtein-transducer.min.js">
+      src="http://dylon.github.com/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.min.js">
     </script>
     <!-- more stuff ... -->
   </head>
@@ -164,6 +164,9 @@ A complete breakdown of the available, builder attributes follows:
   - This is an arity-1 function that accepts a [candidate, distance] pair. It
     should return whatever you want the corresponding element in the results to
     be.
+9. `default_edit_distance(Number) : levenshtein.Builder`
+  - Specifies the default edit distance to use when one is not passed as the
+  	second parameter to `levenshtein.Transducer::transduce(term,n)`.
 
 Here is an example that randomizes the sort order and capitalizes the characters
 of the spelling candidates:
