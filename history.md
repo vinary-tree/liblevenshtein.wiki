@@ -3,7 +3,7 @@
 Based largely on the works of [Stoyan Mihov](http://www.lml.bas.bg/~stoyan/),
 [Klaus Schulz](http://www.klaus-schulze.com/), and Petar Nikolaev Mitankin, this
 library generates Levenshtein transducers using nothing more than an input list
-of dictionary terms. The referenced literature includes: 
+of dictionary terms. The referenced literature includes:
 "[Fast String Correction with Levenshtein-Automata](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.16.652 "Klaus Schulz and Stoyan Mihov (2002)")",
 which defines the algorithm used to generate the Levenshtein automata,
 "[Universal Levenshtein Automata. Building and Properties](http://www.fmi.uni-sofia.bg/fmi/logic/theses/mitankin-en.pdf "Petar Nikolaev Mitankin (2005)")",
@@ -43,7 +43,7 @@ paper also serves as the basis of the Levenshtein automata used by the Apache
 projects, Lucene and Solr ([Lucene's FuzzyQuery is 100 times faster in 4.0](http://blog.mikemccandless.com/2011/03/lucenes-fuzzyquery-is-100-times-faster.html)),
 which itself is based on the project by Jean-Philippe Barrette-LaPierre, [Moman](https://sites.google.com/site/rrettesite/moman).
 
-Steve Hanov pointed me to the paper, 
+Steve Hanov pointed me to the paper,
 "[Incremental Construction of Minimal Acyclic Finite-State Automata](http://dl.acm.org/citation.cfm?id=971842 "Jan Daciuk, Bruce W. Watson, Stoyan Mihov, and Richard E. Watson (2000)")",
 in his blog post entitled, "[Compressing dictionaries with a DAWG](http://stevehanov.ca/blog/index.php?id=115 "Steve Hanov (2011)")".
 Another of Steve's blogs also made an impact on me, namely "[Fast and Easy Levenshtein distance using a Trie](http://stevehanov.ca/blog/index.php?id=114 "Steve Hanov (2011)")".
