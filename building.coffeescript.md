@@ -1,6 +1,6 @@
 [Home](Home) > [Building](building) > CoffeeScript / JavaScript
 
-Afterward [installing the dependencies](installation.coffeescript), simply run
+After [installing the dependencies](installation.coffeescript), simply run
 `cake build` or `cake minify` (if you want the minified, JavaScript libraries).
 You should then find these JavaScript files under `build/`:
 
