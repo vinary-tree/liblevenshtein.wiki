@@ -2,7 +2,7 @@
 
 ### File Structure and Organization
 
-The compiled library consists of three files:
+[Once built](building.coffeescript), the compiled library consists of three files:
 
 1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.min.js))
   - Consists of the Levenshtein transducer and its direct dependencies.
