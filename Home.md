@@ -25,12 +25,12 @@ For a quick demonstration, please visit the [Github Page,
 here](http://dylon.github.io/liblevenshtein/).
 
 [Installation](installation)
+-------------------------------
 
 For installation instructions regarding specific languages, check out the
 following:
 
 - [CoffeeScript / JavaScript](installation.coffeescript)
--------------------------------
 
 Below, you will find instructions for how to clone the `liblevenshtein`
 repository and checkout its submodules, which include the source code for all
