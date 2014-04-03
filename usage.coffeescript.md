@@ -18,17 +18,17 @@ Of course, you may use the CoffeeScript files.  Here is a brief overview of the
 structure of the source code:
 
 - `collection/` - Data structures used by the transducer
-  - [`dawg.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/dawg.html) - Directed Acyclic Word Graph (i.e. MA-FSA, or Minimal Acyclic, Finite-State Automaton)
-  - [`max-heap.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/max-heap.html) - Max heap, used as a priority queue.
+  - [`dawg.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/dawg.html) - Directed Acyclic Word Graph (i.e. MA-FSA, or Minimal Acyclic, Finite-State Automaton)
+  - [`max-heap.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/max-heap.html) - Max heap, used as a priority queue.
 - `levenshtein/` - Files specifically relating to Levenshtein distance
-  - [`builder.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/builder.html) - Constructs Levenshtein transducers.
-  - [`distance.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/distance.html) - Memoized functions for finding Levenshtein distance in the supported algorithms
-  - [`transducer.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/transducer.html) - Driver for the Levenshtein transducer
+  - [`builder.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/builder.html) - Constructs Levenshtein transducers.
+  - [`distance.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/distance.html) - Memoized functions for finding Levenshtein distance in the supported algorithms
+  - [`transducer.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/transducer.html) - Driver for the Levenshtein transducer
 - `util/` - Utility functions, used during testing.
-  - [`mutate.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/mutate.html) - Randomly-mutates a term
-  - [`operations.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/operations.html) - Set of elementary operations that can be performed on a term
-  - [`permutations.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/permutations.html) - Generates all permutations of a list of elements
-  - [`truth-table.coffee`](http://dylon.github.io/liblevenshtein/coffeescript/docs/truth-table.html) - Generates a truth table, which is used when selecting combinations of parameters.
+  - [`mutate.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/mutate.html) - Randomly-mutates a term
+  - [`operations.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/operations.html) - Set of elementary operations that can be performed on a term
+  - [`permutations.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/permutations.html) - Generates all permutations of a list of elements
+  - [`truth-table.coffee`](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/truth-table.html) - Generates a truth table, which is used when selecting combinations of parameters.
 
 Each file composes its own module within the `levenshtein` namespace.
 
@@ -56,7 +56,7 @@ To use the library on your website, reference the desired file from the
 ```
 
 Once the script loads, you should construct a transducer via the [Builder
-Api](http://dylon.github.io/liblevenshtein/coffeescript/docs/builder.html).
+Api](http://dylon.github.io/liblevenshtein/docs/coffeescript/docs/builder.html).
 I'll give you a sample and then a more in-depth breakdown into its
 functionality (assuming [jQuery](http://jquery.com/) is being used):
 
