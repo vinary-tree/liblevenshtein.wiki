@@ -103,70 +103,40 @@ the search box.
 A complete breakdown of the available, builder attributes follows:
 
 1. `dictionary(Array, Boolean) : levenshtein.Builder`
-  - Sets the dictionary for the transducer to the list of items. The list is
-    assumed to be unsorted unless you specify that it is sorted by passing true
-    as the second parameter.
-  - You can pass an instance of `levenshtein.Dawg`, but that is more of a
-    low-level, data structure.  Lists should suite most needs.
+  - Sets the dictionary for the transducer to the list of items. The list is assumed to be unsorted unless you specify that it is sorted by passing true as the second parameter.
+  - You can pass an instance of `levenshtein.Dawg`, but that is more of a low-level, data structure.  Lists should suite most needs.
 2. `algorithm(String) : levenshtein.Builder`
   - Type of Levenshtein algorithm to use for selecting spelling candidates.
   - These are the available algorithms:
     1. `"standard"`
-      - Specifies the standard, Levenshtein algorithm should be used, which
-        consists of a penalty of 1 unit for each of the following elementary
-        operations: _insertion_, _deletion_ and _substitution_.
+      - Specifies the standard, Levenshtein algorithm should be used, which consists of a penalty of 1 unit for each of the following elementary operations: _insertion_, _deletion_ and _substitution_.
     2. `"transposition"`
-      - Similar to the `"standard"` algorithm, but also treats _transpositions_
-        as elementary operations.
-      - In the standard algorithm, a _transposition_ would incur a penalty of 2
-        units.
-      - Since _transpositions_ are among the most common spelling errors, it
-        makes sense to only penalize 1 unit per _transposition_.
+      - Similar to the `"standard"` algorithm, but also treats _transpositions_ as elementary operations.
+      - In the standard algorithm, a _transposition_ would incur a penalty of 2 units.
+      - Since _transpositions_ are among the most common spelling errors, it makes sense to only penalize 1 unit per _transposition_.
     3. `"merge_and_split"`
-      - Similar to the `"standard"` algorithm, but also treams _merges_ and
-        _splits_ as elements operations.
-      - A _merge_ of two characters occurs when they should have been one, e.g.
-        you have read, `"cl"`, when you should have read, `"d"`.
-      - A _split_ of a character occurs when it should have been two characters,
-        e.g. you have read, `"d"`, when you should have read, `"cl"`.
-      - This algorithm is useful in
-        [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition)
-        applications, where computers may not be able to correctly interpret a
-        character in an image.
+      - Similar to the `"standard"` algorithm, but also treams _merges_ and _splits_ as elements operations.
+      - A _merge_ of two characters occurs when they should have been one, e.g.  you have read, `"cl"`, when you should have read, `"d"`.
+      - A _split_ of a character occurs when it should have been two characters, e.g. you have read, `"d"`, when you should have read, `"cl"`.
+      - This algorithm is useful in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) applications, where computers may not be able to correctly interpret a character in an image.
 3. `sort_candidates(Boolean) : levenshtein.Builder`
   - Whether the spelling candidates should be sorted before they are returned.
 4. `case_insensitive_sort(Boolean) : levenshtein.Builder`
-  - Whether the casing of the terms should be ignored while they are being
-    sorted (if they are being sorted).
+  - Whether the casing of the terms should be ignored while they are being sorted (if they are being sorted).
 5. `include_distance(Boolean) : levenshtein.Builder`
-  - Whether to include the distance from the query term of each spelling
-    candidate.
-  - If this is true, the spelling candidates are returned as pairs with their
-    corresponding distances, like so: [["a", 1], ["bc", 2], ["abd", 3]]
+  - Whether to include the distance from the query term of each spelling candidate.
+  - If this is true, the spelling candidates are returned as pairs with their corresponding distances, like so: [["a", 1], ["bc", 2], ["abd", 3]]
 6. `maximum_candidates(Number) : levenshtein.Builder`
-  - Whatever is specified here is the maximum number of spelling candidates that
-    should be returned, each time `levenshtein.Transducer::transduce(...)` is
-    invoked.
-  - If it is left unspecified, every spelling candidate within the tolerated
-    edit distance from the query term will be returned.
+  - Whatever is specified here is the maximum number of spelling candidates that should be returned, each time `levenshtein.Transducer::transduce(...)` is invoked.
+  - If it is left unspecified, every spelling candidate within the tolerated edit distance from the query term will be returned.
 7. `custom_comparator(Function) : levenshtein.Builder`
-  - Useful if you want to change the sort order of spelling candidates
-    (especially if you are restricting the number returned)
-  - This is an arity-2 function that accepts two spelling candidates with their
-    associated distances (pairs, like above).  It should return a value less
-    than 1 if the first candidate is less than the second, a value of 0 if they
-    are equal, and a value greater than 0 if the first candidate is greater than
-    the second.
+  - Useful if you want to change the sort order of spelling candidates (especially if you are restricting the number returned)
+  - This is an arity-2 function that accepts two spelling candidates with their associated distances (pairs, like above).  It should return a value less than 1 if the first candidate is less than the second, a value of 0 if they are equal, and a value greater than 0 if the first candidate is greater than the second.
 8. `custom_transform(Function) : levenshtein.Builder`
-  - Useful if you want to perform some sort of custom transformation on the
-    spelling candidates before they are returned, such as converting them to
-    all-caps, etc.
-  - This is an arity-1 function that accepts a [candidate, distance] pair. It
-    should return whatever you want the corresponding element in the results to
-    be.
+  - Useful if you want to perform some sort of custom transformation on the spelling candidates before they are returned, such as converting them to all-caps, etc.
+  - This is an arity-1 function that accepts a [candidate, distance] pair. It should return whatever you want the corresponding element in the results to be.
 9. `default_edit_distance(Number) : levenshtein.Builder`
-  - Specifies the default edit distance to use when one is not passed as the
-  	second parameter to `levenshtein.Transducer::transduce(term,n)`.
+  - Specifies the default edit distance to use when one is not passed as the second parameter to `levenshtein.Transducer::transduce(term,n)`.
 
 Here is an example that randomizes the sort order and capitalizes the characters
 of the spelling candidates:
