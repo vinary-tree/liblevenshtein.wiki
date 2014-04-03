@@ -142,7 +142,7 @@ A complete breakdown of the available, builder attributes follows:
   - Whether to include the distance from the query term of each spelling
     candidate.
   - If this is true, the spelling candidates are returned as pairs with their
-    corresponding distances, like so: `\[\["a", 1], \["bc", 2], \["abd", 3]]`
+    corresponding distances, like so: `[["a", 1], ["bc", 2], ["abd", 3]]`
 6. `maximum_candidates(Number) : levenshtein.Builder`
   - Whatever is specified here is the maximum number of spelling candidates that
     should be returned, each time `levenshtein.Transducer::transduce(...)` is
