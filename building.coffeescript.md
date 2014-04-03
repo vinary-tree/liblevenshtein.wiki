@@ -50,8 +50,8 @@ lib/
 4 directories, 16 files
 ```
 
-An explanation of the major files follows, the others are intermediate in their
-construction:
+An explanation of the major files follows (the others are intermediate in their
+construction):
 
 1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.min.js))
   - Consists of the Levenshtein transducer and its direct dependencies.
