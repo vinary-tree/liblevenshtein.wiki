@@ -1,10 +1,13 @@
 [Home](Home) > Installation
 
-If you are only interested in a specific language, then check out its
-installation instructions from the list at the bottom of the page.  Below, you
-will find instructions for how to clone the base, `liblevenshtein` repository
-and checkout its submodules (which include the source code for all supported
-languages):
+For installation instructions regarding specific languages, check out the
+following:
+
+- [CoffeeScript / JavaScript](installation.coffeescript)
+
+Below, you will find instructions for how to clone the base, `liblevenshtein`
+repository and checkout its submodules (which include the source code for all
+supported languages):
 
 ```
 % git clone https://github.com/dylon/liblevenshtein.git
@@ -49,8 +52,5 @@ Resolving deltas: 100% (6/6), done.
 Checking connectivity... done.
 Submodule path 'shared': checked out '8c1ccd5d7cb537e82c87380b7b21f0f922a1484b'
 ```
-
-For installing specific languages, check out the following:
-- [CoffeeScript / JavaScript](installation.coffeescript)
 
 [liblevenshtein](https://github.com/dylon/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

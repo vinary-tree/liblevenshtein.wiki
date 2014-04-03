@@ -25,12 +25,16 @@ For a quick demonstration, please visit the [Github Page,
 here](http://dylon.github.io/liblevenshtein/).
 
 [Installation](installation)
+
+For installation instructions regarding specific languages, check out the
+following:
+
+- [CoffeeScript / JavaScript](installation.coffeescript)
 -------------------------------
 
-If you are interested in specific languages, then check out the list of
-installation instructions following this example.  Below, you will find
-instructions for how to clone the `liblevenshtein` repository and checkout its
-submodules, which include the source code for all supported languages:
+Below, you will find instructions for how to clone the `liblevenshtein`
+repository and checkout its submodules, which include the source code for all
+supported languages:
 
 ```
 % git clone https://github.com/dylon/liblevenshtein.git
@@ -75,11 +79,6 @@ Resolving deltas: 100% (6/6), done.
 Checking connectivity... done.
 Submodule path 'shared': checked out '8c1ccd5d7cb537e82c87380b7b21f0f922a1484b'
 ```
-
-For installation instructions regarding specific languages, check out the
-following:
-
-- [CoffeeScript / JavaScript](installation.coffeescript)
 
 [Building](building)
 --------------------
