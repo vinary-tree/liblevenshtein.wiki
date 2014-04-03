@@ -53,4 +53,4 @@ Submodule path 'shared': checked out '8c1ccd5d7cb537e82c87380b7b21f0f922a1484b'
 For installing specific languages, check out the following:
 - [CoffeeScript / JavaScript](installation.coffeescript)
 
-libLevenshtein is maintained by @dylon
+[liblevenshtein](https://github.com/dylon/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

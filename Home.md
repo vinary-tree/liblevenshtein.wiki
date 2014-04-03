@@ -158,4 +158,4 @@ taught by [Dr. Rao Li](http://www.usca.edu/math/~mathdept/rli/) at the
 [University of South Carolina Aiken](http://web.usca.edu/). I highly recommend
 that course if you are in the area.
 
-libLevenshtein is maintained by @dylon
+[liblevenshtein](https://github.com/dylon/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

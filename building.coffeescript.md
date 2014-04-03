@@ -63,4 +63,4 @@ construction):
 Once you've built the library, you may wish to [use the
 library](usage.coffeescript) or [run its tests](testing.coffeescript).
 
-libLevenshtein is maintained by @dylon
+[liblevenshtein](https://github.com/dylon/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)
