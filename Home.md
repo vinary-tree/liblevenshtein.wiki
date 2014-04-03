@@ -24,8 +24,8 @@ of appearing together).
 For a quick demonstration, please visit the [Github Page,
 here](http://dylon.github.io/liblevenshtein/).
 
-Installation
-------------
+[Installation](installation)
+-------------------------------
 
 If you are interested in specific languages, then check out the list of
 installation instructions following this example.  Below, you will find
@@ -81,16 +81,16 @@ following:
 
 - [CoffeeScript / JavaScript](installation.coffeescript)
 
-Building
---------
+[Building](building)
+--------------------
 - [CoffeeScript / JavaScript](building.coffeescript)
 
-Testing
--------
+[Testing](testing)
+------------------
 - [CoffeeScript / JavaScript](testing.coffeescript)
 
-Usage
------
+[Usage](usage)
+--------------
 - [CoffeeScript / JavaScript](usage.coffeescript)
 
 [History](history)
