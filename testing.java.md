@@ -16,3 +16,5 @@ BUILD SUCCESSFUL
 
 Total time: 6.173 secs
 ```
+
+[liblevenshtein](https://github.com/universal-automata/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

@@ -229,4 +229,4 @@ builder = builder.maximum_candidates(10);
 This syntax comes in helpful when you want to pass `builder` to a function that
 builds-upon it: `builder = determineTransducerParams(builder)`.
 
-[liblevenshtein](https://github.com/dylon/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)
+[liblevenshtein](https://github.com/universal-automata/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

@@ -119,4 +119,4 @@ nodeunit@0.8.6 node_modules/nodeunit
 
 Afterwards, you may wish to [build the library](building.coffeescript).
 
-[liblevenshtein](https://github.com/dylon/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)
+[liblevenshtein](https://github.com/universal-automata/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

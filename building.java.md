@@ -21,3 +21,5 @@ build/libs
 
 0 directories, 1 file
 ```
+
+[liblevenshtein](https://github.com/universal-automata/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

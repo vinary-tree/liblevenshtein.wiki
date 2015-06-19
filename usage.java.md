@@ -91,3 +91,5 @@ public class MyAwesomeClass {
 	}
 }
 ```
+
+[liblevenshtein](https://github.com/universal-automata/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

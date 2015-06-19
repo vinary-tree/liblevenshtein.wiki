@@ -4,6 +4,7 @@ For installation instructions regarding specific languages, check out the
 following:
 
 - [CoffeeScript / JavaScript](installation.coffeescript)
+- [Java](installation.coffeescript)
 
 Below, you will find instructions for how to clone the base, `liblevenshtein`
 repository and checkout its submodules (which include the source code for all
@@ -53,4 +54,4 @@ Checking connectivity... done.
 Submodule path 'shared': checked out '8c1ccd5d7cb537e82c87380b7b21f0f922a1484b'
 ```
 
-[liblevenshtein](https://github.com/dylon/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)
+[liblevenshtein](https://github.com/universal-automata/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)

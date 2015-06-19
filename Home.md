@@ -31,6 +31,7 @@ For installation instructions regarding specific languages, check out the
 following:
 
 - [CoffeeScript / JavaScript](installation.coffeescript)
+- [Java](installation.java)
 
 Below, you will find instructions for how to clone the `liblevenshtein`
 repository and checkout its submodules, which include the source code for all
@@ -83,14 +84,17 @@ Submodule path 'shared': checked out '8c1ccd5d7cb537e82c87380b7b21f0f922a1484b'
 [Building](building)
 --------------------
 - [CoffeeScript / JavaScript](building.coffeescript)
+- [Java](building.java)
 
 [Testing](testing)
 ------------------
 - [CoffeeScript / JavaScript](testing.coffeescript)
+- [Java](testing.java)
 
 [Usage](usage)
 --------------
 - [CoffeeScript / JavaScript](usage.coffeescript)
+- [Java](usage.java)
 
 [History](history)
 ------------------
@@ -157,4 +161,4 @@ taught by [Dr. Rao Li](http://www.usca.edu/math/~mathdept/rli/) at the
 [University of South Carolina Aiken](http://web.usca.edu/). I highly recommend
 that course if you are in the area.
 
-[liblevenshtein](https://github.com/dylon/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)
+[liblevenshtein](https://github.com/universal-automata/liblevenshtein) is maintained by [@dylon](https://github.com/dylon)
