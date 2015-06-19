@@ -4,7 +4,7 @@ For installation instructions regarding specific languages, check out the
 following:
 
 - [CoffeeScript / JavaScript](installation.coffeescript)
-- [Java](installation.coffeescript)
+- [Java](installation.java)
 
 Below, you will find instructions for how to clone the base, `liblevenshtein`
 repository and checkout its submodules (which include the source code for all
