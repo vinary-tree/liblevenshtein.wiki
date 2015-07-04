@@ -1,9 +1,43 @@
 [Home](Home) > [Installation](installation) > Java
 
+# Gradle
+
+Add a dependency on com.github.dylon:liblevenshtein:2.1.0 to your project's <code>build.gradle</code>:
+
+```groovy
+// ...
+dependencies {
+  compile 'com.github.dylon:liblevenshtein:2.1.0'
+}
+// ...
+```
+
+# Maven
+
+Add a dependency on com.github.dylon:liblevenshtein:2.1.0 to your project's POM:
+
+```xml
+<project>
+  <!-- ... -->
+  <dependencies>
+    <!-- ... -->
+    <dependency>
+      <groupId>com.github.dylon</groupId>
+      <artifactId>liblevenshtein</artifactId>
+      <version>2.1.0</version>
+    </dependency>
+    <!-- ... -->
+  </dependencies>
+  <!-- ... -->
+</project>
+```
+
+# Git
+
 Install Gradle >= 2.4 and checkout the Java repository:
 
 ```
-% git clone https://github.com/dylon/liblevenshtein-java.git
+% git clone https://github.com/universal-automata/liblevenshtein-java.git
 Cloning into 'liblevenshtein-java'...
 remote: Counting objects: 1340, done.
 remote: Compressing objects: 100% (22/22), done.
@@ -15,7 +49,7 @@ Checking connectivity... done.
 % cd liblevenshtein-java
 
 % git submodule init
-Submodule 'shared' (https://github.com/dylon/liblevenshtein-shared.git) registered for path 'shared'
+Submodule 'shared' (https://github.com/universal-automata/liblevenshtein-shared.git) registered for path 'shared'
 
 % git submodule update
 Cloning into 'shared'...
