@@ -4,11 +4,11 @@
 
 [Once built](building.coffeescript), the compiled library consists of three files:
 
-1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.min.js))
+1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/levenshtein-transducer.min.js))
   - Consists of the Levenshtein transducer and its direct dependencies.
-2. [`levenshtein-distance.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-distance.js) ([`levenshtein-distance.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-distance.min.js))
+2. [`levenshtein-distance.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/levenshtein-distance.js) ([`levenshtein-distance.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/levenshtein-distance.min.js))
   - Consists of the memoized, Levenshtein distance functions.
-3. [`liblevenshtein.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/liblevenshtein.js) ([`liblevenshtein.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/liblevenshtein.min.js))
+3. [`liblevenshtein.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/liblevenshtein.js) ([`liblevenshtein.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/liblevenshtein.min.js))
   - Consists of every file in the library.
 
 The file you are most likely interested in is `levenshtein-transducer.js`, which
@@ -45,7 +45,7 @@ To use the library on your website, reference the desired file from the
   <head>
     <!-- stuff ... -->
     <script type="text/javascript"
-      src="http://dylon.github.com/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.min.js">
+      src="http://dylon.github.com/liblevenshtein/javascripts/2.0.4/levenshtein-transducer.min.js">
     </script>
     <!-- more stuff ... -->
   </head>

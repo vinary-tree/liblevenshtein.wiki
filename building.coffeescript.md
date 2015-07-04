@@ -53,11 +53,11 @@ lib/
 An explanation of the major files follows (the others are intermediate in their
 construction):
 
-1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-transducer.min.js))
+1. [`levenshtein-transducer.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/levenshtein-transducer.js) ([`levenshtein-transducer.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/levenshtein-transducer.min.js))
   - Consists of the Levenshtein transducer and its direct dependencies.
-2. [`levenshtein-distance.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-distance.js) ([`levenshtein-distance.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/levenshtein-distance.min.js))
+2. [`levenshtein-distance.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/levenshtein-distance.js) ([`levenshtein-distance.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/levenshtein-distance.min.js))
   - Consists of the memoized, Levenshtein distance functions.
-3. [`liblevenshtein.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/liblevenshtein.js) ([`liblevenshtein.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.1/liblevenshtein.min.js))
+3. [`liblevenshtein.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/liblevenshtein.js) ([`liblevenshtein.min.js`](http://dylon.github.io/liblevenshtein/javascripts/2.0.4/liblevenshtein.min.js))
   - Consists of every file in the library.
 
 Once you've built the library, you may wish to [use the
