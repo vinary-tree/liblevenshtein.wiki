@@ -22,7 +22,7 @@ starting place, and plug them into whatever model you're using for context
 of appearing together).
 
 For a quick demonstration, please visit the [Github Page,
-here](http://dylon.github.io/liblevenshtein/).
+here](http://universal-automata.github.io/liblevenshtein/).
 
 [Installation](installation)
 -------------------------------
@@ -38,7 +38,7 @@ repository and checkout its submodules, which include the source code for all
 supported languages:
 
 ```
-% git clone https://github.com/dylon/liblevenshtein.git
+% git clone https://github.com/universal-automata/liblevenshtein.git
 Cloning into 'liblevenshtein'...
 remote: Counting objects: 787, done.
 remote: Compressing objects: 100% (431/431), done.
@@ -50,9 +50,9 @@ Checking connectivity... done.
 % cd liblevenshtein
 
 % git submodule init
-Submodule 'coffeescript' (git@github.com:dylon/liblevenshtein-coffeescript.git) registered for path 'coffeescript'
-Submodule 'java' (git@github.com:dylon/liblevenshtein-java.git) registered for path 'java'
-Submodule 'shared' (git@github.com:dylon/liblevenshtein-shared.git) registered for path 'shared'
+Submodule 'coffeescript' (git@github.com:universal-automata/liblevenshtein-coffeescript.git) registered for path 'coffeescript'
+Submodule 'java' (git@github.com:universal-automata/liblevenshtein-java.git) registered for path 'java'
+Submodule 'shared' (git@github.com:universal-automata/liblevenshtein-shared.git) registered for path 'shared'
 
 % git submodule update
 Cloning into 'coffeescript'...
