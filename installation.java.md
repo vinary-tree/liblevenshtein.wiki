@@ -2,19 +2,19 @@
 
 # Gradle
 
-Add a dependency on com.github.dylon:liblevenshtein:2.1.4 to your project's <code>build.gradle</code>:
+Add a dependency on com.github.dylon:liblevenshtein:2.2.0 to your project's <code>build.gradle</code>:
 
 ```groovy
 // ...
 dependencies {
-  compile 'com.github.dylon:liblevenshtein:2.1.4'
+  compile 'com.github.dylon:liblevenshtein:2.2.0'
 }
 // ...
 ```
 
 # Maven
 
-Add a dependency on com.github.dylon:liblevenshtein:2.1.4 to your project's POM:
+Add a dependency on com.github.dylon:liblevenshtein:2.2.0 to your project's POM:
 
 ```xml
 <project>
@@ -24,7 +24,7 @@ Add a dependency on com.github.dylon:liblevenshtein:2.1.4 to your project's POM:
     <dependency>
       <groupId>com.github.dylon</groupId>
       <artifactId>liblevenshtein</artifactId>
-      <version>2.1.4</version>
+      <version>2.2.0</version>
     </dependency>
     <!-- ... -->
   </dependencies>

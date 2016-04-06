@@ -2,7 +2,7 @@
 
 Run `gradle jar`.  That's it!  Gradle will download the required dependencies,
 compile the sources and zip them into a Jar.  You may find the Jar at the
-following location: `build/libs/liblevenshtein-2.1.4.jar`
+following location: `build/libs/liblevenshtein-2.2.0.jar`
 
 ```
 % gradle jar
@@ -17,7 +17,7 @@ Total time: 4.116 secs
 
 % tree build/libs
 build/libs
-└── liblevenshtein-2.1.4.jar
+└── liblevenshtein-2.2.0.jar
 
 0 directories, 1 file
 ```
