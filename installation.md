@@ -4,7 +4,7 @@ For installation instructions regarding specific languages, check out the
 following:
 
 - [CoffeeScript / JavaScript](installation.coffeescript)
-- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/2.2.2/installation.md)
+- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/latest/installation.md)
 
 Below, you will find instructions for how to clone the base, `liblevenshtein`
 repository and checkout its submodules (which include the source code for all
