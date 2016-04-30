@@ -31,7 +31,7 @@ For installation instructions regarding specific languages, check out the
 following:
 
 - [CoffeeScript / JavaScript](installation.coffeescript)
-- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/2.2.2/installation.md)
+- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/latest/installation.md)
 
 Below, you will find instructions for how to clone the `liblevenshtein`
 repository and checkout its submodules, which include the source code for all
@@ -84,17 +84,17 @@ Submodule path 'shared': checked out '8c1ccd5d7cb537e82c87380b7b21f0f922a1484b'
 [Building](building)
 --------------------
 - [CoffeeScript / JavaScript](building.coffeescript)
-- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/2.2.2/building.md)
+- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/latest/building.md)
 
 [Testing](testing)
 ------------------
 - [CoffeeScript / JavaScript](testing.coffeescript)
-- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/2.2.2/testing.md)
+- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/latest/testing.md)
 
 [Usage](usage)
 --------------
 - [CoffeeScript / JavaScript](usage.coffeescript)
-- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/2.2.2/usage.md)
+- [Java](https://github.com/universal-automata/liblevenshtein-java/blob/gh-pages/docs/wiki/latest/usage.md)
 
 [History](history)
 ------------------
