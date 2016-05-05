@@ -100,7 +100,7 @@ Submodule path 'shared': checked out '8c1ccd5d7cb537e82c87380b7b21f0f922a1484b'
 ------------------
 
 Based largely on the works of [Stoyan Mihov](http://www.lml.bas.bg/~stoyan/),
-[Klaus Schulz](http://www.klaus-schulze.com/), and Petar Nikolaev Mitankin, this
+[Klaus Schulz](http://www.cis.uni-muenchen.de/people/schulz.html), and Petar Nikolaev Mitankin, this
 library generates Levenshtein transducers using nothing more than an input list
 of dictionary terms. The referenced literature includes:
 "[Fast String Correction with Levenshtein-Automata](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.16.652 "Klaus Schulz and Stoyan Mihov (2002)")",
